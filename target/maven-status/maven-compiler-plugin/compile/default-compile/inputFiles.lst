@@ -1,0 +1,9 @@
+/Users/elif/projects/smart_library.v2/src/main/java/app/Main.java
+/Users/elif/projects/smart_library.v2/src/main/java/dao/BookDao.java
+/Users/elif/projects/smart_library.v2/src/main/java/dao/LoanDao.java
+/Users/elif/projects/smart_library.v2/src/main/java/dao/StudentDao.java
+/Users/elif/projects/smart_library.v2/src/main/java/entity/Book.java
+/Users/elif/projects/smart_library.v2/src/main/java/entity/BookStatus.java
+/Users/elif/projects/smart_library.v2/src/main/java/entity/Loan.java
+/Users/elif/projects/smart_library.v2/src/main/java/entity/Student.java
+/Users/elif/projects/smart_library.v2/src/main/java/util/HibernateUtil.java

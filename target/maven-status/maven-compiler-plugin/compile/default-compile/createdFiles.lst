@@ -1,0 +1,9 @@
+entity/Loan.class
+app/Main.class
+util/HibernateUtil.class
+entity/BookStatus.class
+entity/Book.class
+dao/LoanDao.class
+dao/StudentDao.class
+dao/BookDao.class
+entity/Student.class

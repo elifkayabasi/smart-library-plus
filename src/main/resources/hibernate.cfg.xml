@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+  <session-factory>
+
+    <!-- SQLite connection -->
+    <property name="hibernate.connection.driver_class">org.sqlite.JDBC</property>
+    <property name="hibernate.connection.url">jdbc:sqlite:smartlibraryplus.db</property>
+
+    <!-- Dialect -->
+    <property name="hibernate.dialect">org.hibernate.community.dialect.SQLiteDialect</property>
+
+    <!-- Schema -->
+    <property name="hibernate.hbm2ddl.auto">update</property>
+
+    <!-- Logs kapalı -->
+    <property name="hibernate.show_sql">false</property>
+    <property name="hibernate.format_sql">false</property>
+
+    <!-- Entity classes -->
+    <mapping class="entity.Book"/>
+    <mapping class="entity.Student"/>
+    <mapping class="entity.Loan"/>
+
+  </session-factory>
+</hibernate-configuration>

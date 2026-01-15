@@ -36,7 +36,7 @@ Book sınıfında kitap durumu tutulmaktadır:
 ---
 
 ## Uygulama Menüsü
-Uygulama çalıştırıldığında aşağıdaki menü sunulmaktadır:
+Uygulama çalıştırıldığında kullanıcıya aşağıdaki menü sunulmaktadır:
 
 1 - Kitap Ekle  
 2 - Kitapları Listele  
@@ -45,6 +45,8 @@ Uygulama çalıştırıldığında aşağıdaki menü sunulmaktadır:
 5 - Kitap Ödünç Ver  
 6 - Ödünç Listesini Görüntüle  
 7 - Kitap Geri Teslim Al  
+8 - Kitap Sil  
+9 - Öğrenci Sil  
 0 - Çıkış  
 
 ---
